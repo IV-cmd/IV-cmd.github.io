@@ -491,13 +491,10 @@
 
 		// Projects folder navigation.
 			var projectsLabels = {
-				'dijkstra': 'Dijkstra',
-				'auto-mp3': 'Auto-Mp3',
-				'chronicles': 'Chronicles',
-				'systems': 'Systems Software',
-				'vit': 'VIT Vellore',
-				'vit/nulakam': 'Nulakam',
-				'professional': 'Professional Training'
+				'systems': 'Systems & Storage',
+				'cpp-notes': 'C++ Systems Notes',
+				'platform': 'Kubernetes & Observability',
+				'publishing': 'Publishing Tooling'
 			};
 
 			window.setProjectsView = function(path, updateHash) {
