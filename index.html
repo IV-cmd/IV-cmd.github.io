@@ -155,15 +155,14 @@
 									</td>
 									<td>
 										<ul class="compact-list">
-											<li>Developed and operate the Kubernetes platform for the ATLAS Event Filter farm across testbed and production at Point 1, on OpenStack-managed infrastructure.</li>
-											<li>Built and maintain the control-room web application for the ATLAS Event Filter farm using React, TypeScript and Python.</li>
-											<li>Automated delivery with GitLab CI/CD: container image builds, CI validation and deployments to Kubernetes/OpenShift, validated on the testbed before production.</li>
-											<li>Designed observability for production Kubernetes clusters, integrating Prometheus, Grafana, OpenTelemetry and OpenSearch for end-to-end metrics, logging and tracing.</li>
-											<li>Built Python (Flask, AsyncIO, WebSockets) backend services streaming Kubernetes events, cluster state and telemetry for real-time monitoring, event diagnostics and failure analysis.</li>
-											<li>Incident response, root-cause analysis and SLI/SLO monitoring; troubleshooting production issues on distributed Linux systems.</li>
-											<li>Co-authored an ATLAS Collaboration contribution for CHEP 2026 on web-native monitoring dashboards using Grafana and JSROOT.</li>
+											<li>Developed and operated the Kubernetes platform for the ATLAS Event Filter farm across testbed and production at Point 1, on OpenStack-managed infrastructure.</li>
+											<li>Built the control-room web application (React, TypeScript, Python) and Flask/AsyncIO/WebSocket services streaming Kubernetes events, cluster state and telemetry for real-time monitoring and failure analysis.</li>
+											<li>Automated delivery with GitLab CI/CD (image builds, CI validation, testbed-first deployments to Kubernetes and OpenShift) and wrote Python/Bash tooling against the Kubernetes API for configuration, dynamic access and deployment.</li>
+											<li>Built observability with Prometheus, Grafana, OpenTelemetry and OpenSearch, and designed multi-window burn-rate alerts and SLO dashboards tying release decisions to error-budget policy.</li>
+											<li>Integrated enterprise SSO (OIDC, LDAP, Kerberos) with secure callback handling and per-environment configuration, resolving production issues in TLS termination, redirect URIs, config loading, kubeconfigs and WebSockets.</li>
+											<li>Took on-call duty and shifts at the Run Control and Trigger desks in the ATLAS control room, handling incident response and root-cause analysis on distributed Linux systems.</li>
 										</ul>
-										<p class="entry-meta"><b>Tools Used:</b> Kubernetes, OpenShift, OpenStack, GitLab CI/CD, React, TypeScript, Python, Flask, Prometheus, Grafana, OpenTelemetry, OpenSearch, Linux.<br>
+										<p class="entry-meta"><b>Tools Used:</b> Kubernetes, OpenShift, OpenStack, GitLab CI/CD, React, TypeScript, Python, Bash, Flask, AsyncIO, WebSockets, Prometheus, Grafana, OpenTelemetry, OpenSearch, OIDC, LDAP, Kerberos, Linux.<br>
 										<b>Company Link:</b> <a href="https://home.cern/">CERN</a></p>
 									</td>
 								</tr>
@@ -182,11 +181,10 @@
 									</td>
 									<td>
 										<ul class="compact-list">
-											<li>Built a proof-of-concept self-healing framework for OpenShift Cluster Logging: detects Fluentd failures through health checks and recovers them automatically via the Kubernetes/OpenShift APIs.</li>
-											<li>Wrote remediation logic in Go and Python with post-recovery verification, so a pipeline is only marked healthy once logs flow again.</li>
-											<li>Exposed Prometheus metrics for failures and recoveries, making the logging pipeline monitorable and alertable.</li>
-											<li>Managed the lifecycle of Persistent Volumes, PVCs and StatefulSets across the lab's Kubernetes clusters.</li>
-											<li>Led migration from deprecated PodSecurityPolicy to Kyverno admission policies, preserving privileged access for OpenEBS components while enforcing workload security.</li>
+											<li>Built a proof-of-concept self-healing framework in Go and Python for OpenShift Cluster Logging that detects Fluentd failures, recovers them through the Kubernetes/OpenShift APIs and verifies that logs flow again.</li>
+											<li>Exposed Prometheus metrics for failures and recoveries and integrated centralized logging and health validation, making the pipeline monitorable and alertable.</li>
+											<li>Led migration from deprecated PodSecurityPolicy to Kyverno admission policies, preserving privileged access for OpenEBS components while enforcing workload security and operational standards.</li>
+											<li>Managed Persistent Volumes, PVCs and StatefulSets across the lab’s Kubernetes clusters and troubleshot production logging-service issues with the platform engineering team.</li>
 										</ul>
 										<p class="entry-meta"><b>Tools Used:</b> Kubernetes, OpenShift, Go, Python, Prometheus, Kyverno, OpenEBS, Fluentd.<br>
 										<b>Institute Link:</b> <a href="https://iisc.ac.in/">IISc</a></p>
