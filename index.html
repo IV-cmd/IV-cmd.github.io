@@ -31,6 +31,7 @@
 					<li><a href="#about">About</a></li>
 					<li><a href="#experience">Experience</a></li>
 					<li><a href="#projects">Projects</a></li>
+					<li><a href="#open-source">Open Source</a></li>
 					<li><a href="#research-publications">Research</a></li>
 					<li><a href="#activities">Activities</a></li>
 					<li><a href="#extras">Extras</a></li>
@@ -117,10 +118,6 @@
 				<br>
 
 				<div class="about-actions">
-					<a class="resume_download" href="./Resumes/Ilakkia_Visakan_Resume.pdf"
-						target="_blank">
-						<button>View Resume</button>
-					</a>
 					<a href="#contact"><button>Links</button></a>
 				</div>
 			</article>
@@ -214,8 +211,8 @@
 								<span class="project-folder-card__logo project-folder-card__logo--icon" aria-hidden="true"><i class="fas fa-microchip"></i></span>
 								<span class="project-folder-card__body">
 									<span class="project-folder-card__title">Systems &amp; Storage</span>
-									<span class="project-folder-card__desc">C++ systems work — distributed storage, erasure coding, Linux I/O.</span>
-									<span class="project-folder-card__meta"><span>2 projects</span></span>
+									<span class="project-folder-card__desc">C++ and Go systems work — distributed storage, networking, Linux I/O.</span>
+									<span class="project-folder-card__meta"><span>3 projects</span></span>
 								</span>
 							</a><a class="project-folder-card" href="#projects/cpp-notes">
 								<span class="project-folder-card__logo project-folder-card__logo--icon" aria-hidden="true"><i class="fas fa-file-code"></i></span>
@@ -229,7 +226,14 @@
 								<span class="project-folder-card__body">
 									<span class="project-folder-card__title">Kubernetes &amp; Observability</span>
 									<span class="project-folder-card__desc">Operators, monitoring and reliability automation for Kubernetes platforms.</span>
-									<span class="project-folder-card__meta"><span>2 projects</span></span>
+									<span class="project-folder-card__meta"><span>4 projects</span></span>
+								</span>
+							</a><a class="project-folder-card" href="#projects/data">
+								<span class="project-folder-card__logo project-folder-card__logo--icon" aria-hidden="true"><i class="fas fa-database"></i></span>
+								<span class="project-folder-card__body">
+									<span class="project-folder-card__title">Data &amp; Analysis</span>
+									<span class="project-folder-card__desc">Consolidating measurement data from distributed sources — validation, provenance, Jupyter analysis.</span>
+									<span class="project-folder-card__meta"><span>1 project</span></span>
 								</span>
 							</a><a class="project-folder-card" href="#projects/publishing">
 								<span class="project-folder-card__logo project-folder-card__logo--icon" aria-hidden="true"><i class="fas fa-book"></i></span>
@@ -349,6 +353,19 @@
 								<div class="project-card__footer">
 									<a href="https://github.com/IV-cmd/storage-io-benchmark" target="_blank" rel="noopener noreferrer">Repository</a>
 								</div>
+							</div><div class="project-card">
+								<div class="project-card__top">
+									<h4 class="project-card__title"><a href="https://github.com/IV-cmd/Multi-Protocol-Network-Stack-Edge-Load-Balancing-Platform" target="_blank" rel="noopener noreferrer">multi-protocol-network-stack</a></h4>
+									<span class="project-badge project-badge--public">Public</span>
+								</div>
+								<p class="project-card__desc">Go network stack and edge load balancer: TCP/UDP, HTTP/1.1, h2c and gRPC servers, L4/L7 proxies, round-robin and least-connections balancing, health-check failover, mutual TLS and Prometheus metrics, tested with go test -race.</p>
+								<ul class="project-card__stats">
+									<li><span class="lang-dot" style="background:#00ADD8"></span>Go</li>
+								</ul>
+								<div class="project-card__topics"><span>go</span><span>grpc</span><span>load-balancing</span><span>mtls</span></div>
+								<div class="project-card__footer">
+									<a href="https://github.com/IV-cmd/Multi-Protocol-Network-Stack-Edge-Load-Balancing-Platform" target="_blank" rel="noopener noreferrer">Repository</a>
+								</div>
 							</div>
 						</div>
 					</section><section class="projects-view" data-projects-view="platform" hidden>
@@ -387,6 +404,58 @@
 								<div class="project-card__topics"><span>kubernetes</span><span>fastapi</span><span>ansible</span><span>compliance</span></div>
 								<div class="project-card__footer">
 									<a href="https://github.com/IV-cmd/config-drift-platform" target="_blank" rel="noopener noreferrer">Repository</a>
+								</div>
+							</div><div class="project-card">
+								<div class="project-card__top">
+									<h4 class="project-card__title"><a href="https://github.com/IV-cmd/multitenant-batch-scheduling-mlops" target="_blank" rel="noopener noreferrer">multitenant-batch-scheduling-mlops</a></h4>
+									<span class="project-badge project-badge--public">Public</span>
+								</div>
+								<p class="project-card__desc">Multi-tenant GPU/CPU batch scheduling and MLOps platform on Kubernetes: Kueue quota cohorts with preemption, Argo pipeline per training run, MLflow tracking, DVC data versioning and capacity observability with Prometheus, validated end to end in CI.</p>
+								<ul class="project-card__stats">
+									<li><span class="lang-dot" style="background:#3572A5"></span>Python</li>
+								</ul>
+								<div class="project-card__topics"><span>kubernetes</span><span>kueue</span><span>argo</span><span>mlflow</span></div>
+								<div class="project-card__footer">
+									<a href="https://github.com/IV-cmd/multitenant-batch-scheduling-mlops" target="_blank" rel="noopener noreferrer">Repository</a>
+								</div>
+							</div><div class="project-card">
+								<div class="project-card__top">
+									<h4 class="project-card__title"><a href="https://github.com/IV-cmd/linux-fleet-homelab" target="_blank" rel="noopener noreferrer">linux-fleet-homelab</a></h4>
+									<span class="project-badge project-badge--public">Public</span>
+								</div>
+								<p class="project-card__desc">Self-hosted server room in miniature: a fleet of AlmaLinux VMs on one Linux host, network-booted and self-installing via PXE/Kickstart, configured with Ansible, monitored with Prometheus/Grafana/Loki, and running a 3-node k3s cluster — with runbooks and incident notes from deliberate breakage practice.</p>
+								<ul class="project-card__stats">
+									<li><span class="lang-dot" style="background:#89e051"></span>Shell</li>
+								</ul>
+								<div class="project-card__topics"><span>kubernetes</span><span>ansible</span><span>pxe</span><span>prometheus</span></div>
+								<div class="project-card__footer">
+									<a href="https://github.com/IV-cmd/linux-fleet-homelab" target="_blank" rel="noopener noreferrer">Repository</a>
+								</div>
+							</div>
+						</div>
+					</section><section class="projects-view" data-projects-view="data" hidden>
+						<div class="projects-view-header">
+							<div class="projects-view-header__brand">
+								<div>
+									<h3>Data &amp; Analysis</h3>
+									<p>Consolidating measurement data from distributed sources.</p>
+								</div>
+							</div>
+							<a class="button small" href="https://github.com/IV-cmd" target="_blank" rel="noopener noreferrer">GitHub</a>
+						</div>
+						<div class="projects-grid">
+							<div class="project-card">
+								<div class="project-card__top">
+									<h4 class="project-card__title"><a href="https://github.com/IV-cmd/global-battery-cell-test-db" target="_blank" rel="noopener noreferrer">global-battery-cell-test-db</a></h4>
+									<span class="project-badge project-badge--public">Public</span>
+								</div>
+								<p class="project-card__desc">Battery-cycling data from independent research laboratories loaded into one PostgreSQL schema: per-lab importers, canonical-unit validation, per-file provenance, idempotent loading, a Python client, anomaly detection and Jupyter notebooks comparing capacity fade across cells.</p>
+								<ul class="project-card__stats">
+									<li><span class="lang-dot" style="background:#3572A5"></span>Python</li>
+								</ul>
+								<div class="project-card__topics"><span>postgresql</span><span>jupyter</span><span>data-quality</span><span>etl</span></div>
+								<div class="project-card__footer">
+									<a href="https://github.com/IV-cmd/global-battery-cell-test-db" target="_blank" rel="noopener noreferrer">Repository</a>
 								</div>
 							</div>
 						</div>
@@ -433,6 +502,16 @@
 				</div>
 			</article>
 
+
+			<article id="open-source" class="wide">
+				<h2 class="major">Open Source</h2>
+				<p class="section-lead">Contributions to open-source projects, reviewed by upstream maintainers.</p>
+				<ul class="compact-list">
+					<li><b>OpenEBS lvm-localpv (CNCF)</b> — merged fix to report the time LVM cut the snapshot as the creation time, improving correctness of Kubernetes stateful storage snapshots. Reviewed and merged by project maintainers. <a href="https://github.com/openebs/lvm-localpv/pull/560" target="_blank" rel="noopener noreferrer">Merged PR</a></li>
+					<li><b>PKP / Open Journal Systems</b> — database query optimisation in pkp-lib batch-loading reviewer assignments, reducing per-request queries in editorial workflows; currently under maintainer review. <a href="https://github.com/pkp/pkp-lib/pull/13820" target="_blank" rel="noopener noreferrer">Open PR</a></li>
+					<li><b>Kubernetes SIG Contributor</b> — contributed to Kubernetes SIG tooling, with GitHub-based development, issue triaging, code reviews and CI testing. Remote.</li>
+				</ul>
+			</article>
 			<article id="research" class="wide">
 				<h2 class="major">Research</h2>
 				<p class="section-lead">Publications and research interests.</p>
