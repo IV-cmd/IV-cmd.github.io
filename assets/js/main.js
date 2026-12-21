@@ -494,7 +494,11 @@
 				'systems': 'Systems & Storage',
 				'cpp-notes': 'C++ Systems Notes',
 				'platform': 'Kubernetes & Observability',
-				'publishing': 'Publishing Tooling'
+				'publishing': 'Publishing Tooling',
+				'networking': 'Networking & Edge',
+				'mlops': 'GPU Scheduling & MLOps',
+				'homelab': 'Linux Fleet & Homelab',
+				'config-drift': 'Config Drift & Compliance'
 			};
 
 			window.setProjectsView = function(path, updateHash) {
