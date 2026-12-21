@@ -57,6 +57,22 @@
 				$nav.addClass('use-middle');
 				$nav_li.eq( ($nav_li.length / 2) ).addClass('is-middle');
 
+				// Items have uneven widths, so put the divider on the real boundary
+				// and shift the nav so that boundary sits on the page centre line.
+				var alignMiddle = function() {
+					var nav = $nav[0],
+						mid = $nav.find('li.is-middle')[0].offsetLeft;
+					nav.style.transform = '';
+					nav.style.setProperty('--mid', mid + 'px');
+					if ($window.width() > 480)
+						nav.style.transform = 'translateX(' + (nav.offsetWidth / 2 - mid) + 'px)';
+				};
+
+				$window.on('load resize', alignMiddle);
+				if (document.fonts && document.fonts.ready)
+					document.fonts.ready.then(alignMiddle);
+				alignMiddle();
+
 			}
 
 	// Main.
