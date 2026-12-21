@@ -497,8 +497,7 @@
 				'publishing': 'Publishing Tooling',
 				'networking': 'Networking & Edge',
 				'mlops': 'GPU Scheduling & MLOps',
-				'homelab': 'Linux Fleet & Homelab',
-				'config-drift': 'Config Drift & Compliance'
+				'homelab': 'Homelab & Tinkering'
 			};
 
 			window.setProjectsView = function(path, updateHash) {

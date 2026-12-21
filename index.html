@@ -225,8 +225,8 @@
 								<span class="project-folder-card__logo project-folder-card__logo--icon" aria-hidden="true"><i class="fas fa-cloud"></i></span>
 								<span class="project-folder-card__body">
 									<span class="project-folder-card__title">Kubernetes &amp; Observability</span>
-									<span class="project-folder-card__desc">Operators, monitoring and reliability automation for Kubernetes platforms.</span>
-									<span class="project-folder-card__meta"><span>1 project</span></span>
+									<span class="project-folder-card__desc">Operators, drift detection, compliance and reliability automation for Kubernetes platforms.</span>
+									<span class="project-folder-card__meta"><span>2 projects</span></span>
 								</span>
 							</a><a class="project-folder-card" href="#projects/networking">
 								<span class="project-folder-card__logo project-folder-card__logo--icon" aria-hidden="true"><i class="fas fa-network-wired"></i></span>
@@ -245,15 +245,8 @@
 							</a><a class="project-folder-card" href="#projects/homelab">
 								<span class="project-folder-card__logo project-folder-card__logo--icon" aria-hidden="true"><i class="fas fa-server"></i></span>
 								<span class="project-folder-card__body">
-									<span class="project-folder-card__title">Linux Fleet &amp; Homelab</span>
-									<span class="project-folder-card__desc">PXE/Kickstart provisioning, Ansible, monitoring and k3s on a self-hosted VM fleet.</span>
-									<span class="project-folder-card__meta"><span>1 project</span></span>
-								</span>
-							</a><a class="project-folder-card" href="#projects/config-drift">
-								<span class="project-folder-card__logo project-folder-card__logo--icon" aria-hidden="true"><i class="fas fa-shield-alt"></i></span>
-								<span class="project-folder-card__body">
-									<span class="project-folder-card__title">Config Drift &amp; Compliance</span>
-									<span class="project-folder-card__desc">Detecting configuration drift, remediation and compliance evidence.</span>
+									<span class="project-folder-card__title">Homelab &amp; Tinkering</span>
+									<span class="project-folder-card__desc">Self-hosted lab experiments — PXE/Kickstart provisioning, Ansible, monitoring and k3s on a VM fleet.</span>
 									<span class="project-folder-card__meta"><span>1 project</span></span>
 								</span>
 							</a><a class="project-folder-card" href="#projects/data">
@@ -388,7 +381,7 @@
 							<div class="projects-view-header__brand">
 								<div>
 									<h3>Kubernetes &amp; Observability</h3>
-									<p>Operators, monitoring and reliability automation.</p>
+									<p>Operators, drift detection, compliance and reliability automation.</p>
 								</div>
 							</div>
 							<a class="button small" href="https://github.com/IV-cmd" target="_blank" rel="noopener noreferrer">GitHub</a>
@@ -408,7 +401,20 @@
 									<a href="https://github.com/IV-cmd/stateful-recovery-operator" target="_blank" rel="noopener noreferrer">Repository</a>
 								</div>
 							</div>
-						</div>
+						<div class="project-card">
+								<div class="project-card__top">
+									<h4 class="project-card__title"><a href="https://github.com/IV-cmd/config-drift-platform" target="_blank" rel="noopener noreferrer">config-drift-platform</a></h4>
+									<span class="project-badge project-badge--public">Public</span>
+								</div>
+								<p class="project-card__desc">Control plane for configuration drift and compliance evidence: collects Kubernetes and VM facts, diffs them against declared YAML, remediates via Ansible, and stores snapshots, drift reports and evidence in Postgres via FastAPI (Trivy, RBAC, NetworkPolicy, TLS, MinIO).</p>
+								<ul class="project-card__stats">
+									<li><span class="lang-dot" style="background:#3572A5"></span>Python</li>
+								</ul>
+								<div class="project-card__topics"><span>kubernetes</span><span>fastapi</span><span>ansible</span><span>compliance</span></div>
+								<div class="project-card__footer">
+									<a href="https://github.com/IV-cmd/config-drift-platform" target="_blank" rel="noopener noreferrer">Repository</a>
+								</div>
+							</div></div>
 					</section><section class="projects-view" data-projects-view="networking" hidden>
 						<div class="projects-view-header">
 							<div class="projects-view-header__brand">
@@ -465,8 +471,8 @@
 						<div class="projects-view-header">
 							<div class="projects-view-header__brand">
 								<div>
-									<h3>Linux Fleet &amp; Homelab</h3>
-									<p>PXE/Kickstart provisioning, Ansible, monitoring and k3s on a self-hosted VM fleet.</p>
+									<h3>Homelab &amp; Tinkering</h3>
+									<p>Self-hosted lab experiments — PXE/Kickstart provisioning, Ansible, monitoring and k3s on a VM fleet.</p>
 								</div>
 							</div>
 							<a class="button small" href="https://github.com/IV-cmd" target="_blank" rel="noopener noreferrer">GitHub</a>
@@ -484,32 +490,6 @@
 								<div class="project-card__topics"><span>kubernetes</span><span>ansible</span><span>pxe</span><span>prometheus</span></div>
 								<div class="project-card__footer">
 									<a href="https://github.com/IV-cmd/linux-fleet-homelab" target="_blank" rel="noopener noreferrer">Repository</a>
-								</div>
-							</div>
-						</div>
-					</section><section class="projects-view" data-projects-view="config-drift" hidden>
-						<div class="projects-view-header">
-							<div class="projects-view-header__brand">
-								<div>
-									<h3>Config Drift &amp; Compliance</h3>
-									<p>Detecting configuration drift, remediation and compliance evidence.</p>
-								</div>
-							</div>
-							<a class="button small" href="https://github.com/IV-cmd" target="_blank" rel="noopener noreferrer">GitHub</a>
-						</div>
-						<div class="projects-grid">
-							<div class="project-card">
-								<div class="project-card__top">
-									<h4 class="project-card__title"><a href="https://github.com/IV-cmd/config-drift-platform" target="_blank" rel="noopener noreferrer">config-drift-platform</a></h4>
-									<span class="project-badge project-badge--public">Public</span>
-								</div>
-								<p class="project-card__desc">Control plane for configuration drift and compliance evidence: collects Kubernetes and VM facts, diffs them against declared YAML, remediates via Ansible, and stores snapshots, drift reports and evidence in Postgres via FastAPI (Trivy, RBAC, NetworkPolicy, TLS, MinIO).</p>
-								<ul class="project-card__stats">
-									<li><span class="lang-dot" style="background:#3572A5"></span>Python</li>
-								</ul>
-								<div class="project-card__topics"><span>kubernetes</span><span>fastapi</span><span>ansible</span><span>compliance</span></div>
-								<div class="project-card__footer">
-									<a href="https://github.com/IV-cmd/config-drift-platform" target="_blank" rel="noopener noreferrer">Repository</a>
 								</div>
 							</div>
 						</div>
